@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이거뭐임? 링크 모음</title>
+<meta name="description" content="@igeo_mwoim 릴스 속 제품 링크 모음 — 번호로 찾으면 끝">
+<meta property="og:title" content="이거뭐임? 링크 모음">
+<meta property="og:description" content="릴스 속 제품, 번호로 찾으면 끝">
+<meta property="og:image" content="img/pfp.jpg">
+<link rel="icon" href="img/pfp.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F8F7F4;
+    --card: #FFFFFF;
+    --ink: #191919;
+    --sub: #8C877D;
+    --line: #E6E2DA;
+    --red: #E62828;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: 'Noto Sans KR', -apple-system, 'Apple SD Gothic Neo', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 28px 16px 48px; }
+
+  header { text-align: center; }
+  .pfp { width: 88px; height: 88px; border-radius: 50%; border: 1px solid var(--line); }
+  h1 { font-size: 24px; font-weight: 800; margin-top: 10px; letter-spacing: -0.5px; }
+  .handle { color: var(--sub); font-size: 14px; margin-top: 2px; }
+  .handle a { color: inherit; text-decoration: none; }
+  .tagline { font-size: 15px; margin-top: 10px; line-height: 1.5; }
+  .series { font-size: 13px; color: var(--sub); margin-top: 4px; }
+
+  .notice {
+    margin-top: 18px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px;
+    font-size: 12px; color: var(--sub); line-height: 1.5; background: var(--card);
+  }
+
+  .search {
+    width: 100%; margin-top: 16px; padding: 12px 14px; font-size: 15px; font-family: inherit;
+    border: 1.5px solid var(--ink); border-radius: 12px; background: var(--card); color: var(--ink);
+  }
+  .search:focus { outline: none; border-color: var(--red); }
+
+  section { margin-top: 30px; }
+  .ep-head { display: flex; align-items: baseline; gap: 8px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+  .ep-no { color: var(--red); font-weight: 800; font-size: 14px; }
+  .ep-title { font-weight: 800; font-size: 18px; letter-spacing: -0.3px; }
+  .ep-date { margin-left: auto; color: var(--sub); font-size: 12px; white-space: nowrap; }
+
+  .item {
+    display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 10px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    text-decoration: none; color: inherit; transition: transform .12s;
+  }
+  .item:active { transform: scale(.98); }
+  .thumb { width: 72px; height: 72px; border-radius: 12px; object-fit: cover; flex: none; background: var(--line); }
+  .rank { font-size: 30px; font-weight: 800; color: var(--red); width: 34px; text-align: center; flex: none; line-height: 1; }
+  .rank small { font-size: 12px; display: block; margin-top: 2px; }
+  .info { flex: 1; min-width: 0; }
+  .name { font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .desc { font-size: 12.5px; color: var(--sub); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tag { display: inline-block; margin-top: 5px; font-size: 11px; background: var(--ink); color: var(--bg); padding: 2px 8px; border-radius: 99px; }
+  .go { flex: none; font-size: 13px; font-weight: 600; color: #fff; background: var(--red); padding: 8px 10px; border-radius: 10px; }
+
+  .empty { margin-top: 30px; text-align: center; color: var(--sub); font-size: 14px; display: none; }
+
+  .all {
+    display: block; margin-top: 30px; text-align: center; padding: 14px; border-radius: 14px;
+    background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; font-size: 15px;
+  }
+  footer { margin-top: 28px; text-align: center; font-size: 11.5px; color: var(--sub); line-height: 1.6; }
+  footer a { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="pfp" src="img/pfp.jpg" alt="이거뭐임? 프로필">
+    <h1>이거뭐임?</h1>
+    <div class="handle"><a href="https://www.instagram.com/igeo_mwoim/">@igeo_mwoim</a></div>
+    <p class="tagline">릴스 속 제품, <b>번호</b>로 찾으면 끝 🔍</p>
+    <p class="series">월 책상 · 수 학생 · 금 신기템 · 일 자취</p>
+  </header>
+
+  <p class="notice">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 쿠팡 할인에 따라 바뀔 수 있어요.</p>
+
+  <input class="search" id="q" type="search" placeholder="제품 이름으로 찾기 (예: 가습기)" autocomplete="off">
+
+  <main id="list"></main>
+  <p class="empty" id="empty">찾는 제품이 없어요 😢 DM 주시면 찾아드려요!</p>
+
+  <a class="all" id="home" href="https://link.coupang.com/a/jB4O4oSqYK" target="_blank" rel="noopener sponsored">🛒 쿠팡 바로가기</a>
+
+  <footer>
+    새 릴스가 올라오면 여기에 제일 먼저 추가돼요.<br>
+    <a href="https://www.instagram.com/igeo_mwoim/">인스타그램 @igeo_mwoim 팔로우</a>
+  </footer>
+</div>
+
+<script>
+// 새 편 추가: EPISODES 맨 위에 한 덩어리 추가 (최신이 위로)
+const EPISODES = [
+  {
+    no: 'EP.02', title: '모르면 손해인 겨울 신기템 TOP5', date: '2026.12.20',
+    items: [
+      { rank: 1, name: '벽난로 불멍 가습기', desc: '진짜 불 같은 수증기 불멍', tag: '2만원대', img: 'img/ep02_1.jpg', url: 'https://link.coupang.com/a/jB4ONHQlyK' },
+      { rank: 2, name: '뿌리는 성에제거제', desc: '긁지 말고 뿌리면 녹아내림', tag: '1만원 이하', img: 'img/ep02_2.jpg', url: 'https://link.coupang.com/a/jB4OxacsWi' },
+      { rank: 3, name: '펭귄 캠프파이어 가습기', desc: '책상 위 작은 캠프파이어', tag: '2만원대', img: 'img/ep02_3.jpg', url: 'https://link.coupang.com/a/jB4NBU5VlI' },
+      { rank: 4, name: '스마트 머그워머', desc: '식은 커피 다시는 없음', tag: '2만원대', img: 'img/ep02_4.jpg', url: 'https://link.coupang.com/a/jB4NkwufSe' },
+      { rank: 5, name: '김서림방지 안경닦이', desc: '마스크 써도 안경에 김 안 서림', tag: '1만원 이하', img: 'img/ep02_5.jpg', url: 'https://link.coupang.com/a/jB4MoEEje0' },
+    ],
+  },
+];
+
+const list = document.getElementById('list');
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function render(q = '') {
+  q = q.trim().replace(/\s/g, '');
+  let shown = 0;
+  list.innerHTML = EPISODES.map(ep => {
+    const items = ep.items.filter(it => !q || (it.name + it.desc + ep.title).replace(/\s/g, '').includes(q));
+    shown += items.length;
+    if (!items.length) return '';
+    return `<section>
+      <div class="ep-head"><span class="ep-no">${ep.no}</span><span class="ep-title">${esc(ep.title)}</span><span class="ep-date">${ep.date}</span></div>
+      ${items.map(it => `
+        <a class="item" href="${it.url}" target="_blank" rel="noopener sponsored">
+          <div class="rank">${it.rank}<small>위</small></div>
+          <img class="thumb" src="${it.img}" alt="" loading="lazy">
+          <div class="info">
+            <div class="name">${esc(it.name)}</div>
+            <div class="desc">${esc(it.desc)}</div>
+            <span class="tag">#${esc(it.tag)}</span>
+          </div>
+          <span class="go">보기</span>
+        </a>`).join('')}
+    </section>`;
+  }).join('');
+  document.getElementById('empty').style.display = shown ? 'none' : 'block';
+}
+
+document.getElementById('q').addEventListener('input', e => render(e.target.value));
+render();
+</script>
+</body>
+</html>
